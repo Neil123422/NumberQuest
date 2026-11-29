@@ -49,3 +49,4 @@ gcc number_quest.c -o number_quest.exe
 - `number_quest.c` - C source code
 - `number_quest.exe` - compiled executable
 - `README.md` - project information
+- `Number_Quest_Project_Documentation` - Documentation regarding the project details
